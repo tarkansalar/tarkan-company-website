@@ -5,6 +5,7 @@ import Header from "@/features/hotseat-main/components/Header";
 import HeroMain from "@/features/hotseat-main/sections/Hero";
 import Credibility from "@/features/hotseat-main/sections/Credibility";
 import WalkAways from "@/features/hotseat-main/sections/WalkAways";
+import WorkshopPhoto from "@/features/hotseat-main/sections/WorkshopPhoto";
 import WhyLive from "@/features/hotseat-main/sections/WhyLive";
 import Qualification from "@/features/hotseat-main/sections/Qualification";
 import FinalClose from "@/features/hotseat-main/sections/FinalClose";
@@ -22,8 +23,9 @@ export const metadata: Metadata = {
 
 // Same layout, section order and styling as /webinar (app/webinar/page.tsx);
 // features/hotseat-main holds text-swapped copies of features/webinar-main.
-// Webinar sections with no Hot Seat copy are not rendered: CodeExplainer,
-// WhatCodeChanges. Every CTA goes to WEBINAR_REGISTRATION_URL (same tab).
+// CodeExplainer has no Hot Seat copy and is not rendered; WhatCodeChanges is
+// replaced by its workshop photo only (WorkshopPhoto). Every CTA goes to
+// WEBINAR_REGISTRATION_URL (same tab).
 export default function HotSeatPage() {
   return (
     <>
@@ -31,6 +33,7 @@ export default function HotSeatPage() {
       <HeroMain />
       <Credibility />
       <WalkAways />
+      <WorkshopPhoto />
       <WhyLive />
       <Qualification />
       <FinalClose />
