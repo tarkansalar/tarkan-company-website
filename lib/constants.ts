@@ -59,6 +59,10 @@ export const HOTSEAT_EVENT_LABEL =
 export const HOTSEAT_TIME_CONVERSIONS =
   "3:00 PM Jakarta · 4:00 PM Singapore · 8:00 AM London · 9:00 AM Berlin · 7:00 PM Sydney";
 
+// Source + tag sent with every /hotseat registration to the GHL webhook
+// (app/api/hotseat) so these contacts are separable from quiz leads.
+export const HOTSEAT_LEAD_SOURCE = "hotseat-2026-12-16";
+
 export const HOTSEAT_INSTAGRAM_URL = "https://www.instagram.com/tarkansalar";
 
 export const HOTSEAT_LINKEDIN_URL = "https://www.linkedin.com/in/tarkansalar";
