@@ -46,3 +46,19 @@ export const ARCHIVE_WEBINAR_URL = "/archive/webinar";
 export const AUDIT_QUIZ_URL = "/audit-quiz";
 
 export const AI_AUDIT_URL = "/ai-audit";
+
+// Free Live Hot Seat (/hotseat). Registration form lives on the page (#register).
+// Wednesday 16 Dec 2026, 4:00 PM Bali/WITA (GMT+8) = 08:00 UTC (Tuan, 3 Dec).
+export const HOTSEAT_EVENT_ISO = "2026-12-16T08:00:00Z";
+
+export const HOTSEAT_EVENT_LABEL =
+  "WEDNESDAY, DECEMBER 16 · 4:00 PM BALI TIME (GMT+8)";
+
+// Static conversions shown under the title. US zones are left to the
+// automatic "your time" line (3 AM New York / midnight Los Angeles).
+export const HOTSEAT_TIME_CONVERSIONS =
+  "3:00 PM Jakarta · 4:00 PM Singapore · 8:00 AM London · 9:00 AM Berlin · 7:00 PM Sydney";
+
+export const HOTSEAT_INSTAGRAM_URL = "https://www.instagram.com/tarkansalar";
+
+export const HOTSEAT_LINKEDIN_URL = "https://www.linkedin.com/in/tarkansalar";
