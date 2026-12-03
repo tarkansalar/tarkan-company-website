@@ -1,18 +1,13 @@
 import type { Metadata } from "next";
-import Header from "@/features/hotseat/components/Header";
 import Footer from "@/components/layout/Footer";
-import Hero from "@/features/hotseat/sections/Hero";
-import {
-  WhichOne,
-  OnlyWay,
-  TwoThings,
-  OneQuestion,
-  WhoAnswers,
-  WhyFree,
-  HowItWorks,
-  Bonus,
-} from "@/features/hotseat/sections/Body";
-import FinalCta from "@/features/hotseat/sections/FinalCta";
+import FloatingChat from "@/components/widgets/FloatingChat";
+import Header from "@/features/hotseat-main/components/Header";
+import HeroMain from "@/features/hotseat-main/sections/Hero";
+import Credibility from "@/features/hotseat-main/sections/Credibility";
+import WalkAways from "@/features/hotseat-main/sections/WalkAways";
+import WhyLive from "@/features/hotseat-main/sections/WhyLive";
+import Qualification from "@/features/hotseat-main/sections/Qualification";
+import FinalClose from "@/features/hotseat-main/sections/FinalClose";
 
 const TITLE = "Free Live Hot Seat · Bring Me Your Biggest Business Problem";
 const DESCRIPTION =
@@ -25,23 +20,22 @@ export const metadata: Metadata = {
   twitter: { title: TITLE, description: DESCRIPTION },
 };
 
+// Same layout, section order and styling as /webinar (app/webinar/page.tsx);
+// features/hotseat-main holds text-swapped copies of features/webinar-main.
+// Webinar sections with no Hot Seat copy are not rendered: CodeExplainer,
+// WhatCodeChanges. Every CTA goes to WEBINAR_REGISTRATION_URL (same tab).
 export default function HotSeatPage() {
   return (
     <>
       <Header />
-      <main>
-        <Hero />
-        <WhichOne />
-        <OnlyWay />
-        <TwoThings />
-        <OneQuestion />
-        <WhoAnswers />
-        <WhyFree />
-        <HowItWorks />
-        <Bonus />
-        <FinalCta />
-      </main>
+      <HeroMain />
+      <Credibility />
+      <WalkAways />
+      <WhyLive />
+      <Qualification />
+      <FinalClose />
       <Footer />
+      <FloatingChat />
     </>
   );
 }

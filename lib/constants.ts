@@ -47,7 +47,8 @@ export const AUDIT_QUIZ_URL = "/audit-quiz";
 
 export const AI_AUDIT_URL = "/ai-audit";
 
-// Free Live Hot Seat (/hotseat). Registration form lives on the page (#register).
+// Free Live Hot Seat (/hotseat). Every CTA on the page goes to
+// WEBINAR_REGISTRATION_URL (same GHL form as /webinar, Tuan 3 Dec).
 // Wednesday 16 Dec 2026, 4:00 PM Bali/WITA (GMT+8) = 08:00 UTC (Tuan, 3 Dec).
 export const HOTSEAT_EVENT_ISO = "2026-12-16T08:00:00Z";
 
@@ -59,9 +60,7 @@ export const HOTSEAT_EVENT_LABEL =
 export const HOTSEAT_TIME_CONVERSIONS =
   "3:00 PM Jakarta · 4:00 PM Singapore · 8:00 AM London · 9:00 AM Berlin · 7:00 PM Sydney";
 
-// Source + tag sent with every /hotseat registration to the GHL webhook
-// (app/api/hotseat) so these contacts are separable from quiz leads.
-export const HOTSEAT_LEAD_SOURCE = "hotseat-2026-12-16";
+export const HOTSEAT_CTA_LABEL = "Get My Problem Solved Live";
 
 export const HOTSEAT_INSTAGRAM_URL = "https://www.instagram.com/tarkansalar";
 
