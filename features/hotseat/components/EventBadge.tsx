@@ -8,7 +8,12 @@ export default function EventBadge() {
         FREE LIVE HOT SEAT · {HOTSEAT_EVENT_LABEL}
       </p>
       <p className="font-inter text-sm sm:text-base text-white/80 leading-[1.5] mt-2">
-        {HOTSEAT_TIME_CONVERSIONS}
+        {HOTSEAT_TIME_CONVERSIONS.split(" · ").map((item, i) => (
+          <span key={item}>
+            {i > 0 && " · "}
+            <span className="whitespace-nowrap">{item}</span>
+          </span>
+        ))}
       </p>
       <LocalTime className="font-inter text-xs sm:text-sm text-supporting leading-[1.5] mt-1" />
     </div>
