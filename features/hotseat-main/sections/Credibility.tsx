@@ -1,4 +1,4 @@
-import { HOST_IMG } from "@/features/webinar-main/data/images";
+import { HOST_IMG, WORKSHOP_IMG } from "@/features/webinar-main/data/images";
 
 const SEATS: Array<[string, string]> = [
   ["Factory", "my own in China, 50M+ units produced"],
@@ -78,6 +78,21 @@ export default function Credibility() {
           <h3 className="font-space font-extrabold text-2xl lg:text-3xl text-white leading-[1.2] tracking-[-0.02em] mb-8">
             What one question has been worth
           </h3>
+
+          {/* Workshop photo (frame + caption as in webinar-main WhatCodeChanges) */}
+          <div className="bg-card-bg border-l-4 border-neon overflow-hidden mb-10">
+            <img
+              src={WORKSHOP_IMG}
+              alt="Workshop with elite entrepreneurs - Dubai Harbour"
+              className="w-full object-cover aspect-[16/9]"
+              style={{ objectPosition: "center 40%" }}
+            />
+            <div className="border-t border-white/10 bg-white/[0.03] px-5 py-3 text-center">
+              <p className="font-inter text-sm text-white font-medium tracking-wide">
+                Workshop with elite entrepreneurs - Dubai Harbour
+              </p>
+            </div>
+          </div>
 
           <div className="space-y-6 mb-6">
             {RESULTS.map((r) => (
