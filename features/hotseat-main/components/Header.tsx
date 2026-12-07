@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useEffect } from "react";
 import { WEBINAR_REGISTRATION_URL, HOTSEAT_CTA_LABEL } from "@/lib/constants";
 
-// Copy of components/layout/Header for /hotseat: identical look, but the CTA
+// Copy of components/layout/Header for /webinar: identical look, but the CTA
 // goes to the event registration form (WEBINAR_REGISTRATION_URL, same tab)
 // instead of the booking calendar.
 export default function Header() {

@@ -47,8 +47,8 @@ export const AUDIT_QUIZ_URL = "/audit-quiz";
 
 export const AI_AUDIT_URL = "/ai-audit";
 
-// Free Live Hot Seat (/hotseat). Every CTA on the page goes to
-// WEBINAR_REGISTRATION_URL (same GHL form as /webinar, Tuan 3 Dec).
+// Free Live Hot Seat (now /webinar; /hotseat redirects there, Tuan 7 Dec).
+// Every CTA goes to WEBINAR_REGISTRATION_URL (GHL form, Tuan 3 Dec).
 // Wednesday 16 Dec 2026, 11:00 PM Bali/WITA (GMT+8) = 15:00 UTC (Tuan via Sakura, 3 Dec).
 export const HOTSEAT_EVENT_ISO = "2026-12-16T15:00:00Z";
 
