@@ -1,7 +1,7 @@
 import { WEBINAR_V2_EVENT_ISO } from "@/lib/constants";
 import CountdownTimer from "../components/CountdownTimer";
 import { VSL_VIDEO } from "../data/images";
-import { EventTimes, RegisterCta } from "./EventTime";
+import { EventCard } from "./EventTime";
 
 // Section 1 of the Hot Seat artifact (refs/webinar-artifact, Tuan 7 Dec).
 export default function HeroMain() {
@@ -43,22 +43,21 @@ export default function HeroMain() {
         />
 
         {/* Event details */}
-        <div className="border-l-4 border-neon pl-5 mb-10">
-          <div className="font-space font-bold text-lg sm:text-xl text-white leading-[1.35]">
-            Live on Wednesday, December 16
+        <EventCard
+          title="Live on Wednesday, December 16"
+          ctaId="wb-hero-cta"
+          note={
+            <>
+              Free &middot; Name and email only &middot; Stay anonymous if you
+              want
+            </>
+          }
+        >
+          {/* Countdown */}
+          <div className="mt-6">
+            <CountdownTimer targetIso={WEBINAR_V2_EVENT_ISO} />
           </div>
-          <EventTimes />
-        </div>
-
-        {/* Countdown */}
-        <div className="mb-10">
-          <CountdownTimer targetIso={WEBINAR_V2_EVENT_ISO} />
-        </div>
-
-        <RegisterCta id="wb-hero-cta" />
-        <p className="font-inter text-sm text-supporting mt-4">
-          Free &middot; Name and email only &middot; Stay anonymous if you want
-        </p>
+        </EventCard>
       </div>
     </section>
   );

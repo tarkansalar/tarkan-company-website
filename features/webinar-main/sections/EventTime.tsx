@@ -44,20 +44,61 @@ export function EventTimes() {
       <p className="font-inter text-sm sm:text-base text-supporting leading-[1.6] mt-2">
         {WEBINAR_V2_TIME_CONVERSIONS}
       </p>
-      <YourTime className="font-inter text-sm sm:text-base text-white mt-1" />
+      <YourTime className="font-inter font-bold text-sm sm:text-base text-neon mt-3" />
     </>
   );
 }
 
 /** "Get My Problem Solved Live" -> registration form, same tab. */
-export function RegisterCta({ id }: { id?: string }) {
+export function RegisterCta({
+  id,
+  fullWidth = false,
+}: {
+  id?: string;
+  fullWidth?: boolean;
+}) {
   return (
     <a
       id={id}
       href={WEBINAR_REGISTRATION_URL}
-      className="bg-neon text-black font-space font-bold px-8 py-4 text-lg hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-neon active:scale-[0.98] transition-[background-color,transform] inline-block"
+      className={`bg-neon text-black font-space font-bold px-8 py-4 text-lg hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-neon active:scale-[0.98] transition-[background-color,transform] ${
+        fullWidth ? "block w-full text-center rounded-md" : "inline-block"
+      }`}
     >
       {HOTSEAT_CTA_LABEL}
     </a>
+  );
+}
+
+/**
+ * Event card (artifact, Tuan 7 Dec): title + zone line + neon "Your time",
+ * optional extra content (hero countdown), full-width CTA and centred note,
+ * all inside one dark rounded card.
+ */
+export function EventCard({
+  title,
+  ctaId,
+  note,
+  children,
+}: {
+  title: string;
+  ctaId: string;
+  note: React.ReactNode;
+  children?: React.ReactNode;
+}) {
+  return (
+    <div className="bg-card-bg border border-white/10 rounded-lg p-6 sm:p-8">
+      <div className="font-space font-bold text-lg sm:text-xl text-white leading-[1.35]">
+        {title}
+      </div>
+      <EventTimes />
+      {children}
+      <div className="mt-6">
+        <RegisterCta id={ctaId} fullWidth />
+      </div>
+      <p className="font-inter text-sm text-supporting text-center mt-4">
+        {note}
+      </p>
+    </div>
   );
 }

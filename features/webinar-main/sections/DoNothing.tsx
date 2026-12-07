@@ -1,4 +1,4 @@
-import { EventTimes, RegisterCta } from "./EventTime";
+import { EventCard } from "./EventTime";
 
 // Section 8 of the Hot Seat artifact: "And If You Do Nothing?" + final CTA.
 export default function DoNothing() {
@@ -19,17 +19,16 @@ export default function DoNothing() {
           </p>
         </div>
 
-        <div className="border-l-4 border-neon pl-5 mb-10">
-          <div className="font-space font-bold text-lg sm:text-xl text-white leading-[1.35]">
-            Wednesday, December 16. One live room.
-          </div>
-          <EventTimes />
-        </div>
-
-        <RegisterCta id="wb-final-cta" />
-        <p className="font-inter text-sm text-supporting mt-4">
-          Free &middot; Name and email only &middot; Bring your real problem
-        </p>
+        <EventCard
+          title="Wednesday, December 16. One live room."
+          ctaId="wb-final-cta"
+          note={
+            <>
+              Free &middot; Name and email only &middot; Bring your real
+              problem
+            </>
+          }
+        />
       </div>
     </section>
   );

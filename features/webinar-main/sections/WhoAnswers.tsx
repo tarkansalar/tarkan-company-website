@@ -48,7 +48,7 @@ export default function WhoAnswers() {
           <ul className="space-y-3">
             {SEATS.map(([label, text]) => (
               <li key={label} className="border-l-2 border-neon/60 pl-4">
-                <strong className="text-white">{label}</strong> {text}
+                <strong className="text-neon">{label}</strong> {text}
               </li>
             ))}
           </ul>
