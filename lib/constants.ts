@@ -61,6 +61,14 @@ export const HOTSEAT_TIME_CONVERSIONS =
 
 export const HOTSEAT_CTA_LABEL = "Get My Problem Solved Live";
 
+// /webinar v2 (Hot Seat artifact, Tuan 7 Dec). WEBINAR_EVENT_ISO above stays
+// for /archive/webinar. Wednesday 16 Dec 2026, 3:00 PM London = 15:00 UTC.
+export const WEBINAR_V2_EVENT_ISO = "2026-12-16T15:00:00Z";
+
+// Static conversions, exact order and wording of the artifact.
+export const WEBINAR_V2_TIME_CONVERSIONS =
+  "3:00 PM London · 4:00 PM Berlin · 10:00 AM New York · 7:00 AM Los Angeles · 10:00 PM Jakarta · 11:00 PM Bali";
+
 export const HOTSEAT_INSTAGRAM_URL = "https://www.instagram.com/tarkansalar";
 
 export const HOTSEAT_LINKEDIN_URL = "https://www.linkedin.com/in/tarkansalar";

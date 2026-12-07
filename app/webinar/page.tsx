@@ -1,34 +1,43 @@
-import Header from "@/components/layout/Header";
+import type { Metadata } from "next";
 import Footer from "@/components/layout/Footer";
 import FloatingChat from "@/components/widgets/FloatingChat";
+import Header from "@/features/hotseat-main/components/Header";
 import HeroMain from "@/features/webinar-main/sections/Hero";
-import CodeExplainer from "@/features/webinar-main/sections/CodeExplainer";
-import Credibility from "@/features/webinar-main/sections/Credibility";
-import WalkAways from "@/features/webinar-main/sections/WalkAways";
-import WhatCodeChanges from "@/features/webinar-main/sections/WhatCodeChanges";
-import WhyLive from "@/features/webinar-main/sections/WhyLive";
-import Qualification from "@/features/webinar-main/sections/Qualification";
-import FinalClose from "@/features/webinar-main/sections/FinalClose";
+import TwoThings from "@/features/webinar-main/sections/TwoThings";
+import HowItWorks from "@/features/webinar-main/sections/HowItWorks";
+import WhichOne from "@/features/webinar-main/sections/WhichOne";
+import CodeResults from "@/features/webinar-main/sections/CodeResults";
+import WhoAnswers from "@/features/webinar-main/sections/WhoAnswers";
+import Faq from "@/features/webinar-main/sections/Faq";
+import DoNothing from "@/features/webinar-main/sections/DoNothing";
 
-export const metadata = {
-  title:
-    "The Blue Ocean Code™ Live Event · Free Event for Consumer Brand Founders",
-  description:
-    "60-minute live event for founders and leaders of consumer brands. Find the 2-3 words your entire company should run on. Live only. Free. 3 Hot Seats.",
+const TITLE = "Free Live Hot Seat · Bring Me Your Biggest Business Problem";
+const DESCRIPTION =
+  "One live room on Zoom. No slides. No pitch. You leave with your problem solved and your Blue Ocean Code.";
+
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
+  openGraph: { title: TITLE, description: DESCRIPTION },
+  twitter: { title: TITLE, description: DESCRIPTION },
 };
 
+// /webinar v2: copy and section order from Tuan's Hot Seat artifact
+// (refs/webinar-artifact/artifact-text-extract-2026-12-07.md). Header is the
+// /hotseat header (same look, CTA "Get My Problem Solved Live" -> registration
+// form, same tab). Every CTA goes to WEBINAR_REGISTRATION_URL.
 export default function WebinarMainPage() {
   return (
     <>
-      <Header ctaLabel="Find My Blue Ocean Code" />
+      <Header />
       <HeroMain />
-      <CodeExplainer />
-      <Credibility />
-      <WalkAways />
-      <WhatCodeChanges />
-      <WhyLive />
-      <Qualification />
-      <FinalClose />
+      <TwoThings />
+      <HowItWorks />
+      <WhichOne />
+      <CodeResults />
+      <WhoAnswers />
+      <Faq />
+      <DoNothing />
       <Footer />
       <FloatingChat />
     </>
