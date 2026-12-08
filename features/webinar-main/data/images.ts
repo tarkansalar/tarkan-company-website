@@ -11,3 +11,8 @@ export const TEASER_VIDEO =
 // Webinar VSL: 1920x1080 (16:9), 4m48s, 33.7 MB. Cover frame at t=1s.
 export const VSL_VIDEO =
   "https://wobiecnlwkpkjseambzd.supabase.co/storage/v1/object/public/tarkan-company-asset/VSL_WEBINAR.mp4";
+
+// Live Room VSL (16 Dec): vertical 1080x1920 (9:16), H.264 30fps, 55.8 MB,
+// faststart. Cover frame at t=1s. VSL_VIDEO above is kept for rollback.
+export const VSL_VIDEO_16DEC =
+  "https://wobiecnlwkpkjseambzd.supabase.co/storage/v1/object/public/tarkan-company-asset/VSL_LIVEROOM_16DEC.mp4";

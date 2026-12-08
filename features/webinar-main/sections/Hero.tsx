@@ -1,6 +1,6 @@
 import { WEBINAR_V2_EVENT_ISO } from "@/lib/constants";
 import CountdownTimer from "../components/CountdownTimer";
-import { VSL_VIDEO } from "../data/images";
+import { VSL_VIDEO_16DEC } from "../data/images";
 import { EventCard } from "./EventTime";
 
 // Section 1 of the Hot Seat artifact (refs/webinar-artifact, Tuan 7 Dec).
@@ -33,13 +33,14 @@ export default function HeroMain() {
           problem solved and your Blue Ocean Code.
         </p>
 
-        {/* VSL - landscape 16:9, cover frame at 1s */}
+        {/* VSL - vertical 9:16 (1080x1920), max 420px wide and centred,
+            object-contain so nothing is cropped, cover frame at 1s */}
         <video
-          src={`${VSL_VIDEO}#t=1`}
+          src={`${VSL_VIDEO_16DEC}#t=1`}
           controls
           playsInline
           preload="metadata"
-          className="w-full aspect-video bg-card-bg border-l-4 border-neon object-cover mb-12"
+          className="block w-full max-w-[420px] mx-auto aspect-[9/16] object-contain bg-card-bg border-l-4 border-neon mb-12"
         />
 
         {/* Event details */}
